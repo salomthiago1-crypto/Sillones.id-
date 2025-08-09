@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contacto por WhatsApp - Productos</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:20px; color:#222; }
+  .search-box { margin-bottom: 20px; }
+  .grid { display:flex; gap:16px; flex-wrap:wrap; }
+  .card { border:1px solid #e3e3e3; padding:12px; width:260px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,.04); transition:0.2s ease; }
+  .card img { width:100%; height:160px; object-fit:cover; border-radius:4px; }
+  .card h4 { margin:10px 0 6px; font-size:16px; }
+  .btn { display:inline-block; padding:8px 12px; background:#ffcc4d; color:#111; text-decoration:none; border-radius:4px; margin-top:8px; }
+  .card:hover { box-shadow:0 4px 8px rgba(0,0,0,0.15); transform:scale(1.02); }
+  form { margin-top:22px; max-width:640px; }
+  label { display:block; margin:10px 0 6px; font-size:13px; }
+  input[type="text"], select, textarea { width:100%; padding:10px; border:1px solid #d7d7d7; border-radius:4px; font-size:14px; box-sizing:border-box; }
+  textarea { min-height:100px; resize:vertical; }
+  .row { display:flex; gap:12px; }
+  .col { flex:1; }
+  .submit { background:#2b8a3e; color:#fff; border:none; padding:12px 16px; border-radius:6px; cursor:pointer; margin-top:12px; }
+  .selected { outline: 3px solid #ffd966; }
+  .note { font-size:13px; color:#666; margin-top:6px; }
+  @media (max-width: 600px) {
+    .grid { flex-direction: column; }
+    .card { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<h2>Productos</h2>
+
+<!-- Buscador -->
+<div class="search-box">
+  <input type="text" id="buscador" placeholder="Buscar producto..." />
+</div>
+
+<div class="grid" id="productos">
+  <div class="card" data-name="Sillón Laura Individual">
+    <img src="https://drive.google.com/uc?export=view&id=Silonlauraindividual" alt="Sillón Laura Individual">
+    <h4>Sillón Laura Individual</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sillón Caldera">
+    <img src="https://drive.google.com/uc?export=view&id=SillonCaldera" alt="Sillón Caldera">
+    <h4>Sillón Caldera</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Helena">
+    <img src="https://drive.google.com/uc?export=view&id=SofaHelena" alt="Sofá Helena">
+    <h4>Sofá Helena</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Modul">
+    <img src="https://drive.google.com/uc?export=view&id=SofaModul" alt="Sofá Modul">
+    <h4>Sofá Modul</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Teddy">
+    <img src="https://drive.google.com/uc?export=view&id=SofaTeddy" alt="Sofá Teddy">
+    <h4>Sofá Teddy</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Clásico Tusor">
+    <img src="https://drive.google.com/uc?export=view&id=SofaClasicoTusor" alt="Sofá Clásico Tusor">
+    <h4>Sofá Clásico Tusor</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Mount con Base Perimetral con Bastidor">
+    <img src="https://drive.google.com/uc?export=view&id=SofaMountconBasePerimetralconBastidor" alt="Sofá Mount con Base Perimetral con Bastidor">
+    <h4>Sofá Mount con Base Perimetral con Bastidor</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Patagonia">
+    <img src="https://drive.google.com/uc?export=view&id=SofaPatagonia" alt="Sofá Patagonia">
+    <h4>Sofá Patagonia</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Respaldo de Cama">
+    <img src="https://drive.google.com/uc?export=view&id=Respaldcama" alt="Respaldo de Cama">
+    <h4>Respaldo de Cama</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Netflix">
+    <img src="https://drive.google.com/uc?export=view&id=SofaNetflix" alt="Sofá Netflix">
+    <h4>Sofá Netflix</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Cubo">
+    <img src="https://drive.google.com/uc?export=view&id=SofaCubo" alt="Sofá Cubo">
+    <h4>Sofá Cubo</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Mónaco">
+    <img src="https://drive.google.com/uc?export=view&id=SofaMonaco" alt="Sofá Mónaco">
+    <h4>Sofá Mónaco</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+
+  <div class="card" data-name="Sofá Nórdico">
+    <img src="https://drive.google.com/uc?export=view&id=SofaNordico" alt="Sofá Nórdico">
+    <h4>Sofá Nórdico</h4>
+    <a href="#" class="btn btn-consultar">Consultar precio</a>
+  </div>
+</div>
+
+<form id="contactForm" onsubmit="return enviarWhatsApp();">
+  <h3>Contactar por WhatsApp</h3>
+
+  <label>Producto seleccionado</label>
+  <input type="text" id="producto" readonly placeholder="Selecciona un producto arriba" />
+
+  <div class="row">
+    <div class="col">
+      <label>Tu nombre</label>
+      <input type="text" id="nombre" placeholder="ej.: María Pérez" required />
+    </div>
+    <div class="col">
+      <label>Tu teléfono (opcional)</label>
+      <input type="text" id="telefonoUser" placeholder="ej.: 1123456789" />
+    </div>
+  </div>
+
+  <label>Enviar mensaje a:</label>
+  <select id="numeroSeleccionado">
+    <option value="549115565907">Atención Ventas</option>
+    <option value="5491126670612">Atención Postventa</option>
+  </select>
+
+  <label>Mensaje</label>
+  <textarea id="mensaje" placeholder="Escribe una consulta o detalle extra..."></textarea>
+
+  <div class="note">Al enviar se abrirá WhatsApp con el mensaje listo para enviar.</div>
+  <button type="submit" class="submit">Enviar por WhatsApp</button>
+</form>
+
+<script>
+  // Filtrar productos
+  document.getElementById('buscador').addEventListener('input', function(){
+    const filtro = this.value.toLowerCase();
+    document.querySelectorAll('.card').forEach(card => {
+      const nombre = card.getAttribute('data-name').toLowerCase();
+      card.style.display = nombre.includes(filtro) ? 'block' : 'none';
+    });
+  });
+
+  // Seleccionar producto
+  document.querySelectorAll('.btn-consultar').forEach(button=>{
+    button.addEventListener('click', function(e){
+      e.preventDefault();
+      const card = this.closest('.card');
+      const nombre = card.getAttribute('data-name') || card.querySelector('h4').innerText;
+      document.querySelectorAll('.card').forEach(c=>c.classList.remove('selected'));
+      card.classList.add('selected');
+      document.getElementById('producto').value = nombre;
+      window.scrollTo({ top: document.getElementById('contactForm').offsetTop - 20, behavior: 'smooth' });
+    });
+  });
+
+  // Enviar mensaje por WhatsApp
+  function enviarWhatsApp(){
+    const producto = document.getElementById('producto').value || "Producto no especificado";
+    const nombre = document.getElementById('nombre').value.trim() || "Sin nombre";
+    const telefonoUser = document.getElementById('telefonoUser').value.trim();
+    const mensajeUsuario = document.getElementById('mensaje').value.trim();
+    const numero = document.getElementById('numeroSeleccionado').value;
+
+    let mensaje = `Hola, tengo una consulta sobre: *${producto}*.%0A`;
+    mensaje += `Nombre: ${encodeURIComponent(nombre)}%0A`;
+    if(telefonoUser) mensaje += `Teléfono: ${encodeURIComponent(telefonoUser)}%0A`;
+    if(mensajeUsuario) mensaje += `%0AMensaje: ${encodeURIComponent(mensajeUsuario)}`;
+
+    const url = `https://wa.me/${numero}?text=` + mensaje;
+    window.open(url, '_blank');
+    return false;
+  }
+</script>
+
+</body>
+</html>
